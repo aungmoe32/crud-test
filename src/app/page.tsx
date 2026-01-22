@@ -132,9 +132,7 @@ const ProductForm = ({
 
       <Select
         value={formData.category}
-        onValueChange={(value) =>
-          setFormData({ ...formData, category: value })
-        }
+        onValueChange={(value) => setFormData({ ...formData, category: value })}
       >
         <SelectTrigger>
           <SelectValue placeholder="Select Category" />
@@ -317,9 +315,8 @@ const App = () => {
     setProducts(products.filter((p) => p.id !== id))
   }
 
-
   return (
-    <div className="container  p-6 space-y-6">
+    <div className="container p-6 space-y-6">
       <div className="flex justify-between items-center">
         <h1 className="text-3xl font-bold">Product Management</h1>
 
@@ -334,10 +331,10 @@ const App = () => {
             <DialogHeader>
               <DialogTitle>Create New Product</DialogTitle>
             </DialogHeader>
-            <ProductForm 
+            <ProductForm
               formData={formData}
               setFormData={setFormData}
-              onSubmit={handleCreate} 
+              onSubmit={handleCreate}
               submitLabel="Create Product"
               onCancel={() => {
                 setIsCreateDialogOpen(false)
@@ -473,10 +470,10 @@ const App = () => {
           <DialogHeader>
             <DialogTitle>Edit Product</DialogTitle>
           </DialogHeader>
-          <ProductForm 
+          <ProductForm
             formData={formData}
             setFormData={setFormData}
-            onSubmit={handleUpdate} 
+            onSubmit={handleUpdate}
             submitLabel="Update Product"
             onCancel={() => {
               setIsEditDialogOpen(false)

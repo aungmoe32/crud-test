@@ -3,7 +3,7 @@ import { cn } from "@mijn-ui/utils"
 
 const Table = React.forwardRef<HTMLTableElement, React.ComponentProps<"table">>(
   ({ className, ...props }, ref) => (
-    <table ref={ref} className={cn("relative text-sm", className)} {...props} />
+    <table ref={ref} className={cn("relative text-sm w-full", className)} {...props} />
   ),
 )
 
